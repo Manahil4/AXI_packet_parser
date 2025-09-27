@@ -1,0 +1,30 @@
+#!/bin/sh                              
+#Test run script    
+                  
+make run_sim                       \
+OPT="+UVM_VERBOSITY=UVM_MEDIUM     \
++UVM_TESTNAME=axi_basic_test
+
+# Configure interface parameters
++DATA_WIDTH=64
++USER_WIDTH=4
++HAS_STRB=1
+
+# Set packet constraints
++min_packet_bytes=128
++max_packet_bytes=2048
++max_interpacket_gap=20
+
+# Enable protocol features
++user_has_sop=1
++user_has_eop=1
++allow_unaligned=1
+
+# Control error injection
++error_rate=0.05
++inject_error=1
+
+# Run specific test case
++UVM_TESTNAME=ipv4_parser_test"
+GUI=0         
+                   

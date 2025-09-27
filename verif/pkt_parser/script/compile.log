@@ -1,0 +1,19 @@
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+Start time: 04:02:35 on Sep 07,2025
+vlog "+incdir+/home/ubuntu/ICS/uvm_1.2/uvm-1.2/src/" -sv -mfcu -work /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/script/work "+define+VSIM" -timescale=1ns/100fs "+incdir+/home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/sequence_item" "+incdir+/home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/sequence" "+incdir+/home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/config" "+incdir+/home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/common" "+incdir+/home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/interface" "+incdir+/home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/agent" "+incdir+/home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/scoreboard" "+incdir+/home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/env" "+incdir+/home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb" "+incdir+/home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/test/short_test" /home/ubuntu/Downloads/axi_pkt_parser/design/pkt_parser/delay_fifo.sv /home/ubuntu/Downloads/axi_pkt_parser/design/pkt_parser/metadata_pipeline.sv /home/ubuntu/Downloads/axi_pkt_parser/design/pkt_parser/pkt_parser_prcr.sv /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/interface/axi_st_input.sv /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/interface/axi_st_output.sv /home/ubuntu/ICS/uvm_1.2/uvm-1.2/src/uvm_pkg.sv /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/package/pkt_parser_pkg.sv /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/vlib/tb_pkt_parser_prcr.sv -l /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/script/compile.log 
+-- Compiling module delay_fifo
+-- Compiling module metadata_pipeline
+** Warning: /home/ubuntu/Downloads/axi_pkt_parser/design/pkt_parser/metadata_pipeline.sv(7): (vlog-13314) Defaulting port 'header_data' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+-- Compiling module pkt_parser_prcr
+-- Compiling interface axi_st_input
+-- Compiling interface axi_st_output
+-- Compiling package uvm_pkg
+-- Compiling package pkt_parser_pkg
+-- Importing package uvm_pkg
+-- Compiling module tb_pkt_parser_prcr
+-- Importing package pkt_parser_pkg
+
+Top level modules:
+	tb_pkt_parser_prcr
+End time: 04:02:39 on Sep 07,2025, Elapsed time: 0:00:04
+Errors: 0, Warnings: 1

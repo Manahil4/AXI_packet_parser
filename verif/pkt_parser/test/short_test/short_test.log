@@ -1,0 +1,25 @@
+# vsim -c tb_pkt_parser_prcr -sv_lib /home/ubuntu/ICS/uvm_1.2/uvm-1.2/lib/uvm_dpi -work /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/script/work "+UVM_TESTNAME=short_test" "+UVM_CONFIG_DB_TRACE" -classdebug -l short_test.log -do "run -a; q" 
+# Start time: 04:02:40 on Sep 07,2025
+# Loading /tmp/root@ubuntu-2204_dpi_9018/linuxaloem_gcc-7.4.0/export_tramp.so
+# ** Error (suppressible): (vsim-19) Failed to access library 'work' at "work".
+# No such file or directory. (errno = ENOENT)
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading sv_std.std
+# Loading /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/script/work.uvm_pkg
+# Loading /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/script/work.pkt_parser_pkg
+# Loading /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/script/work.tb_pkt_parser_prcr
+# Loading /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/script/work.axi_st_input
+# Loading /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/script/work.axi_st_output
+# Loading /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/script/work.pkt_parser_prcr
+# Loading /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/script/work.delay_fifo
+# Loading /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/script/work.metadata_pipeline
+# ** Fatal: (vsim-8451) /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/agent/axi_input_monitor.sv(7): Virtual interface resolution cannot find a matching instance for 'virtual axi_st_input.monitor_mp'.
+# Candidates are:
+# 	/home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/vlib/tb_pkt_parser_prcr.sv(14): axi_st_input #(11, 64, 0, 2) axi_st_input_intf()
+#    Time: 0 ps  Iteration: 0  Region: /pkt_parser_pkg File: /home/ubuntu/Downloads/axi_pkt_parser/verif/pkt_parser/uvm_tb/agent/axi_input_monitor.sv Line: 46
+# FATAL ERROR while loading design
+# Error loading design
+# End time: 04:02:41 on Sep 07,2025, Elapsed time: 0:00:01
+# Errors: 2, Warnings: 0
